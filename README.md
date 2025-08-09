@@ -9,7 +9,7 @@
 Clone the project
 
 ```bash
-  git clone https://github.com/abdulaziz-m5u/siakad-laravel.git nama_project
+
 ```
 
 ```bash
